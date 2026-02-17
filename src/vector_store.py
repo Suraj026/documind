@@ -32,7 +32,7 @@ pc = Pinecone(api_key = os.getenv("PINECONE_API_KEY"))
 if indexName not in pc.list_indexes().names():
     pc.create_index(
         name = indexName,
-        dimension = 784,
+        dimension = 768,
         metric = "dotproduct", # for sparse search
         spec = ServerlessSpec(
             cloud = "aws",
